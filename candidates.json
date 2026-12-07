@@ -1,0 +1,21 @@
+{
+    "job_description": "python , data science , excel",
+    "required_skills": [
+        "Python",
+        "Data Science",
+        "Excel"
+    ],
+    "total_candidates": 1,
+    "candidates": [
+        {
+            "name": "611223243019_Hrishi_A_AI&DS.pdf",
+            "email": "hrishiashokkumar@gmail.com",
+            "skills": [
+                "Python",
+                "Data Science",
+                "Excel"
+            ],
+            "score": 100.0
+        }
+    ]
+}
